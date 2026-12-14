@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>My Todo List</title>
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <script src="js/app.js" defer></script>
 </head>
 <body class="bg-gray-100 min-h-screen p-4">
     <!-- Header -->
@@ -28,7 +29,7 @@
                     class="border border-gray-300 rounded-lg p-3 focus:outline-none focus:ring-2 focus:ring-blue-500">
             </div>
                 
-            <div class="flex flex-col gap-2"
+            <div class="flex flex-col gap-2">
                 <label for="date" class="font-medium text-gray-700">Date</label>
                 <input   
                     type="date" 
@@ -59,9 +60,10 @@
         <!-- Pending Task -->
         <section class="mt-8">
             <h2 class="font-bold text-xl mb-3 text-blue-800">My Tasks
-
             </h2>
-            <ul class="flex flex-col gap-3">
+            <p id="tasks-left" class="text-sm text-gray-500 mb-3"></p>
+
+            <ul id="task-list" class="flex flex-col gap-3">
                 <li>
                     <div class="flex items-center gap-2 bg-gray-50 rounded-lg p-3 trasnsition duration-300 hover:-translate-x-4 hover:shadow-lg">
                         <input type="checkbox" id="task1">
@@ -73,7 +75,7 @@
                     <div class="flex items-center gap-2 bg-gray-50 rounded-lg p-3 trasnsition duration-300 hover:-translate-x-4 hover:shadow-lg">
                         <input type="checkbox" id="task2">
                         <label for="task2">Learn Tailwind CSS</label>
-                    </div>
+                    </div> 
                 </li>
 
                 <li>
